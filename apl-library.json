@@ -1,0 +1,20 @@
+{
+  "name": "kumoai",
+  "package": "kumoai",
+  "version": "1.0.0",
+  "title": "مكتبة kumoai — مكتبة kumoai للغة APL للغة APL",
+  "description": "مكتبة kumoai للغة APL. كلمات عربية للغة APL تلف حزمة kumoai.",
+  "entry": "kumoai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kumoai"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kumoai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kumoai"
+}
