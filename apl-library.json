@@ -3,7 +3,7 @@
  "package": "kumoai",
  "version": "1.0.0",
  "title": "مكتبة kumoai للغة APL",
- "description": "مكتبة kumoai للغة APL. كلمات عربية للغة APL تلف حزمة kumoai.",
+ "description": "تشغيل النماذج على منصة البيانات الحديثة بأسماء عربية: إنشاء المشاريع وتصدير المخرجات.",
  "entry": "kumoai_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
